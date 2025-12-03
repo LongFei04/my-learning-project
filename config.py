@@ -1,0 +1,27 @@
+# config.py
+
+# 屏幕设置
+SCREEN_WIDTH = 1920
+SCREEN_HEIGHT = 1080
+FPS = 60
+
+# 颜色定义
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+TEXTBOX_COLOR = (40, 40, 80)
+TEXTBOX_SIDE_COLOR = (100, 100, 200)
+LINE_COLOR = (70, 70, 150)
+
+# 文本框设置
+TEXTBOX_WIDTH = 1200 #文本框宽和高
+TEXTBOX_HEIGHT = 250
+TEXTBOX_MARGIN_BOTTOM = 80 #文本框距离屏幕（窗口）底部
+TEXTBOX_PADDING_X = 25 #文字相较于文本框左上角位置
+TEXTBOX_PADDING_Y = 25
+LINE_Y_OFFSET = 30 #文本框装饰线条
+LINE_PADDING = 10
+
+# 字体设置
+FONT_SIZE = 48
+
+TEXT_WAIT_TIME = 50 #打字机效果每个字与字之间显示的间隔
