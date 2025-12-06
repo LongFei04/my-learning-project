@@ -4,7 +4,7 @@ import sys
 import config
 from loguru import logger as lg
 from textbox import TextBox
-
+import command
 
 class Game:
 	def __init__(self):
@@ -31,13 +31,13 @@ class Game:
 		self.textbox = TextBox(config.SCREEN_WIDTH, config.SCREEN_HEIGHT)
 		lg.info("已创建文本框对象")
 		
-		self.test_text = """测试文字，\n在文本框11111111111111111111111"""
+		self.test_text = """测试文字，\n在文本框锟斤拷烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫"""
 		lg.info("已创建测试文本")
 		try:
-			self.textbox.set_text(self.test_text)  # 修正：使用test_text而不是self.test_text
+			self.textbox.set_text(self.test_text,self.font)  # 修正：使用test_text而不是self.test_text
 		except:
 			lg.error("调用set text的方法出错")
-		self.command_system = CommandSystem(self)
+		self.command_system = command.CommandSystem(self)
 	
 	def parse_text_with_commands(self, text: str):
 		"""解析包含命令的文本"""
