@@ -4,9 +4,12 @@ import sys
 import config
 import loguru as lg
 import game
+import os
 
-lg.logger.add("main.log",retention=1)
+os.remove("main.log")
 
+lg.logger.add("main.log")
+lg.logger.info("开始运行")
 def main():
 	# 初始化pygame
 
